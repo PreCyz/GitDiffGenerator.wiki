@@ -1,4 +1,4 @@
-### Tips
+### Here you can find some useful tips and hints.
 
 1. If program is executed with command line parameters and _applicationProperties.json_ file at the same time, then setup from command line has higher priority. Unless, `preferredArgSource` is set to `FILE`, then _applicationProperties.json_ has higher priority.
 

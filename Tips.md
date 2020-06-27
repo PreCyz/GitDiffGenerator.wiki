@@ -9,3 +9,8 @@
 4. You can pass some parameters command line way and other _applicationProperties.json_ way. For instance, if you don't want to set your password in _applicationProperties.json_, you can pass it as command line param.
 
 5. When application is executed with `itemType = TOOLKIT_DOCS`, then item file is a _zip_ file. It is because there could be more then one document created or changed by the user.
+
+6. In order to execute the application from the IDE for Java 11+ use the following as VM options:
+```
+-p {PATH-TO-JAVAFX-SDK}\lib --add-modules=javafx.fxml,javafx.controls,javafx.media,javafx.web,javafx.swing --add-exports=javafx.base/com.sun.javafx.event=ALL-UNNAMED
+```

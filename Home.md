@@ -2,7 +2,7 @@
 
 Here you can find all useful information about Gipter. Follow the links to know more about:
 
-[Parameters description](https://github.com/PreCyz/GitDiffGenerator/wiki/Parameters-description)<br/>
+[Parameters](https://github.com/PreCyz/GitDiffGenerator/wiki/Parameters)<br/>
 [Gipter from CLI](https://github.com/PreCyz/GitDiffGenerator/wiki/Gipter-from-CLI)<br/>
 Wizard.(_in progress_)<br/>
 Main window.(_in progress_)<br/>

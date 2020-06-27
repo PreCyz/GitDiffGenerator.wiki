@@ -7,7 +7,7 @@ The command runs Gipter with the default values for all parameters.
 ### java -jar with params
 For *Windows*
 ```
-java -jar Gipter.jar useUI=N author="Anakin Skywalker" itemPath="c:\\Path\\to\\git\\diff\\item" 
+java -jar Gipter.jar useUI=N author="Anakin Skywalker" itemPath="c:\\Path\\to\\git\\diff\\item"
 projectPath="c:\\Path\\to\\git\\project1,c:\\Path\\to\\git\\project"
 ```
 For *Linux*

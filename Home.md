@@ -6,6 +6,7 @@ Here you can find all useful information about Gipter. Follow the links to know 
 [Gipter from CLI](https://github.com/PreCyz/GitDiffGenerator/wiki/Gipter-from-CLI)<br/>
 [Examples](https://github.com/PreCyz/GitDiffGenerator/wiki/Examples)<br/>
 [Tips](https://github.com/PreCyz/GitDiffGenerator/wiki/Tips)<br/>
+[Custom item name](https://github.com/PreCyz/GitDiffGenerator/wiki/Custom-item-name)
 Custom command.(_in progress_)<br/>
 Wizard.(_in progress_)<br/>
 Main window.(_in progress_)<br/>

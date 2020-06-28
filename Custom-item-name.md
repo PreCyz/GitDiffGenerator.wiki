@@ -10,7 +10,7 @@ Here is an example to clarify things. Lets use the pattern from above picture as
 
 The list of predefine values is as follows:
 ```
-CURRENT_DATE,
+    CURRENT_DATE,
     CURRENT_YEAR,
     CURRENT_WEEK_NUMBER,
     CURRENT_MONTH_NAME,

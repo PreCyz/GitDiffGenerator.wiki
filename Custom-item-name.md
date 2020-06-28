@@ -30,5 +30,5 @@ The list of predefine values is as follows:
     END_DATE_WEEK_NUMBER
 ```
 
-You may noticed that there are values written with capitol letters and non-capitol letters. It means that if you want to have start date month name written with non-capitol letters then you must choose following pattern `{start_date_month_name}`. If you want to have the same value but written with capitol letters then choose `{START_DATE_MONTH_NAME}`.
+You may noticed that there are values written with capitol letters and non-capitol letters. It means that if you want to have start date month name written with non-capitol letters then you must choose following pattern `{start_date_month_name}`. If you want to have the same value but written with capitol letters then choose `{START_DATE_MONTH_NAME}`.<br/><br/>
 The UI contains smart autocompletion so you will have no problem to use predefined values. Autocompletion is case sensitive.

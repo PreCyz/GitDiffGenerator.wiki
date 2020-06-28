@@ -10,9 +10,9 @@ Here you can find all useful information about Gipter. Follow the links to know 
 [Custom command](https://github.com/PreCyz/GitDiffGenerator/wiki/Custom-command)<br/>
 [Item types](https://github.com/PreCyz/GitDiffGenerator/wiki/Item-types)<br/>
 [Wizard](https://github.com/PreCyz/GitDiffGenerator/wiki/Wizard)<br/>
+[License](https://github.com/PreCyz/GitDiffGenerator/wiki/License)<br/>
 Main window.(_in progress_)<br/>
 Application settings.(_in progress_)<br/>
 Toolkit details.(_in progress_)<br/>
 Job window.(_in progress_)<br/>
 Security.(_in progress_)<br/>
-License.(_in progress_)<br/>

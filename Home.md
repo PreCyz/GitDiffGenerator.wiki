@@ -1,5 +1,7 @@
 ### Welcome to the Gipter wiki!
 
+To use Gipter you should have installed Java 8 or Java 11+. <br/><br/>
+
 Here you can find all useful information about Gipter. Follow the links to know more about:
 
 [Parameters](https://github.com/PreCyz/GitDiffGenerator/wiki/Parameters)<br/>

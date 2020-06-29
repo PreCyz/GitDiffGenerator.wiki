@@ -1,6 +1,6 @@
 ### Description of the application settings window.
 
-Application settings window displays some settings for the Gipter. You can modify them from here. This is how the window looks like:
+Application settings window displays some settings for the Gipter. You can also, modify them from here. This is how the window looks like:
 
 ![Application settings](https://github.com/PreCyz/GitDiffGenerator/blob/master/docs/wiki/application-settings.png)<br/>
 

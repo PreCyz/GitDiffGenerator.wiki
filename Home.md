@@ -13,8 +13,8 @@ Here you can find all useful information about Gipter. Follow the links to know 
 [Item types](https://github.com/PreCyz/GitDiffGenerator/wiki/Item-types)<br/>
 [Wizard](https://github.com/PreCyz/GitDiffGenerator/wiki/Wizard)<br/>
 [License](https://github.com/PreCyz/GitDiffGenerator/wiki/License)<br/>
+[Application settings](https://github.com/PreCyz/GitDiffGenerator/wiki/Application-settings)<br/>
 Main window.(_in progress_)<br/>
-Application settings.(_in progress_)<br/>
 Toolkit details.(_in progress_)<br/>
 Tray.(_in progress_)<br/>
 Job window.(_in progress_)<br/>

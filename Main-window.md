@@ -1,4 +1,3 @@
-### This is main window.
 The main window is the hearth of the UI. From here you can:
 * go to every corner of the application,
 * execute item generation,

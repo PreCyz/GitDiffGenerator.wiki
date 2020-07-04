@@ -16,5 +16,4 @@ Here you can find all useful information about Gipter. Follow the links to know 
 [Application settings](https://github.com/PreCyz/GitDiffGenerator/wiki/Application-settings)<br/>
 [Toolkit details](https://github.com/PreCyz/GitDiffGenerator/wiki/Toolkit-details)
 [Main window](https://github.com/PreCyz/GitDiffGenerator/wiki/Main-window)<br/>
-Tray.(_in progress_)<br/>
-Job window.(_in progress_)<br/>
+[Job window](https://github.com/PreCyz/GitDiffGenerator/wiki/Job-window)<br/>

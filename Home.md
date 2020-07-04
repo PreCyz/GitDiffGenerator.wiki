@@ -5,9 +5,8 @@ To use Gipter you must install Java 8 or Java 11+. <br/><br/>
 Here you can find all useful information about Gipter. Follow the links to know more about:
 
 [Parameters](https://github.com/PreCyz/GitDiffGenerator/wiki/Parameters)
-
-[Gipter from CLI](https://github.com/PreCyz/GitDiffGenerator/wiki/Gipter-from-CLI)<br/>
-[Examples](https://github.com/PreCyz/GitDiffGenerator/wiki/Examples)<br/>
+[Gipter from CLI](https://github.com/PreCyz/GitDiffGenerator/wiki/Gipter-from-CLI)
+[Examples](https://github.com/PreCyz/GitDiffGenerator/wiki/Examples)
 [Tips](https://github.com/PreCyz/GitDiffGenerator/wiki/Tips)<br/>
 [Custom item name](https://github.com/PreCyz/GitDiffGenerator/wiki/Custom-item-name)<br/>
 [Custom command](https://github.com/PreCyz/GitDiffGenerator/wiki/Custom-command)<br/>

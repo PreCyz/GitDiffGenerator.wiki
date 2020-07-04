@@ -18,4 +18,3 @@ Here you can find all useful information about Gipter. Follow the links to know 
 Main window.(_in progress_)<br/>
 Tray.(_in progress_)<br/>
 Job window.(_in progress_)<br/>
-Security.(_in progress_)<br/>

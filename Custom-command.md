@@ -18,3 +18,5 @@ There are few rules to follow:
 author, gitAuthor, mercurialAuthor, svnAuthor, committerEmail, startDate, endDate
 ```
 6. If you want to use placeholder then surround the placeholder with `${` at the beginning and `}` at the end. You can see the example in attached json file.
+
+Note: If you enter the author with the space inside, make sure that you surrund the value with `"`. Here is an example: `author=\"Obi Wan Kenobi\"`.

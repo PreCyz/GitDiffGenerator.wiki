@@ -17,3 +17,4 @@ Below links contain useful information about Gipter. Follow the links to know mo
 [Toolkit details](https://github.com/PreCyz/GitDiffGenerator/wiki/Toolkit-details)
 [Main window](https://github.com/PreCyz/GitDiffGenerator/wiki/Main-window)<br/>
 [Job window](https://github.com/PreCyz/GitDiffGenerator/wiki/Job-window)<br/>
+[Reminder job](https://github.com/PreCyz/GitDiffGenerator/wiki/Reminder-job)<br/>

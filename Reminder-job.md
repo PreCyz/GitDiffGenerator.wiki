@@ -3,7 +3,7 @@ The main purpouse of the job is to check if there are any item uploaded for the 
 
 The job can be switched off from application settings:
 
-![Check last item setting](https://github.com/PreCyz/GitDiffGenerator/blob/master/docs/wiki/check-last-item-job-app-settings.png)
+![Check last item setting](https://github.com/PreCyz/GitDiffGenerator/blob/wiki/docs/wiki/check-last-item-job-app-settings.png)
 
 The frequency of the job can be modified manually in the `applicationProperties.json`. Edit that file and change the following section:
 ```

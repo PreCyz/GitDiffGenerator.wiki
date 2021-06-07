@@ -9,7 +9,7 @@ If you define a job and terminate the application and the execution time is rich
 
 Job window looks as follows:
 
-![Job window](https://github.com/PreCyz/GitDiffGenerator/blob/master/docs/wiki/job-window.png)
+![Job window](https://github.com/PreCyz/GitDiffGenerator/blob/wiki/docs/wiki/job-window.png)
 
 You are allowed to defined only 1 job. There are for types of jobs:
 1. weekly,

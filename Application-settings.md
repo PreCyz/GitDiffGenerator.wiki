@@ -2,7 +2,7 @@
 
 Application settings window displays some settings for the Gipter. You can also, modify them from here. This is how the window looks like:
 
-![Application settings](https://github.com/PreCyz/GitDiffGenerator/blob/master/docs/wiki/application-settings.png)<br/>
+![Application settings](https://github.com/PreCyz/GitDiffGenerator/blob/wiki/docs/wiki/application-settings.png)<br/>
 
 The list of settings that you can change from here is as follows:
 

@@ -1,7 +1,7 @@
 ### Customization of item name
 You can use some predefine values when you are defining the file name prefix. <br/><br/>
 
-![fileNamePrefix example](https://github.com/PreCyz/GitDiffGenerator/blob/master/docs/wiki/file_name_prefix.png)<br/><br/>
+![fileNamePrefix example](https://github.com/PreCyz/GitDiffGenerator/blob/wiki/docs/wiki/file_name_prefix.png)<br/><br/>
 
 When you use predefined values, then these values will be replaced by the real ones. In above example `{CURRENT_YEAR}`,
 `{CURRENT_MONTH_NAME}`, `{CURRENT_WEEK_NUMBER}` will be replaced by the real values. Remember that your copyright item and the name of produced file will have the same name.<br/><br/>

@@ -13,7 +13,7 @@ This is the reflection of all parameters that are defined in the Gipter applicat
 
 Here is how the window looks like:<br/><br/>
 
-![Main window](https://github.com/PreCyz/GitDiffGenerator/blob/wiki/docs/wiki/main.png)
+![Main window](https://github.com/PreCyz/GitDiffGenerator/blob/wiki/docs/wiki/main_window.png)
 
 Main window is organized in 3 different sections:
 1. Toolkit credentials,

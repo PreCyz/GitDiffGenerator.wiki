@@ -59,4 +59,21 @@ If display names don't work then use the names taken from the links of these lis
 It is an upload type. This option should be used by the users that do not create code, but work with the documentation. In that case the copyright items are created from documentations produced by the user.<br/> 
 How the application handles such a case? Documentation of the project is kept on SharePoint in different folders. In order to extract the changes from these documents made by the user,<br/>
 application will scan the documents from given folders within given date range (_startDate and endDate_). Because of the nature of SharePoint, the produced item will consist pair of documents before and after the change made by the user.<br/>
-The example will explain what exactly item consists.
+The example will explain what exactly item consists of.
+##### Example
+The document consists of the following history:
+1. Change made by `Obi-Wan Kenobi` on 2021-01-01
+2. Change made by `Yoda` on 2021-02-01
+3. Change made by `Mace Windu` on 2021-03-01
+4. Change made by `Yoda` on 2021-04-01
+5. Change made by `Obi-Wan Kenobi` on 2021-05-01
+6. Change made by `Kit Fisto` on 2021-06-01
+7. Change made by `Ki-Adi-Mundi` on 2021-07-01
+8. Change made by `Obi-Wan Kenobi` on 2021-08-01
+9. Change made by `Obi-Wan Kenobi` on 2021-09-01
+
+The copyright item generated for `Obi-Wan Kenobi` from `2021-01-01` will contain the following list of the documents (zipped into one file):<br/>
+Pair no 1: 1 & 2<br/>
+Pair no 2: 4 & 5<br/>
+Pair no 3: 7 & 9<br/>
+Pair contains snapshot before and after the last change made by the requested author.
